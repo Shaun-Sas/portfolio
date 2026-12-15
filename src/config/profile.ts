@@ -141,10 +141,10 @@ export const profile: ProfileConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://shaunaksastikar.dev",
   githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "Shaun-Sas",
   leetcodeUsername:
-    process.env.NEXT_PUBLIC_LEETCODE_USERNAME || "your-leetcode-username",
+    process.env.NEXT_PUBLIC_LEETCODE_USERNAME || "user4953C",
   socials: {
     github: "https://github.com/Shaun-Sas",
-    leetcode: "https://leetcode.com/",
+    leetcode: "https://leetcode.com/u/user4953C/",
     linkedin: "https://www.linkedin.com/in/shaunak-sastikar-29a746261/",
     instagram: "https://www.instagram.com/sssastikar/",
   },

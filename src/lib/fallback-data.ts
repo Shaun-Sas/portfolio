@@ -135,7 +135,7 @@ export function getFallbackLeetCodeData(
   notice?: string
 ): LeetCodeTelemetry {
   const displayUser =
-    username && !username.startsWith("your-") ? username : "Shaun-Sas";
+    username && !username.startsWith("your-") ? username : "user4953C";
   return {
     source,
     username: displayUser,
