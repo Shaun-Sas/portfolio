@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-subtle: #edeae2;
+  --ink: #141413;
+  --ink-muted: #64615a;
+  --border: rgba(20, 20, 19, 0.11);
+  --border-strong: rgba(20, 20, 19, 0.22);
+  --accent: #d94e2a;
+  --accent-soft: rgba(217, 78, 42, 0.1);
+  --accent-2: #2563eb;
+  --pixel-green: #16a34a;
+  --pixel-amber: #d97706;
+  --pixel-red: #dc2626;
+  --shadow-card: 0 1px 2px rgba(20, 20, 19, 0.04),
+    0 12px 32px -12px rgba(20, 20, 19, 0.07);
+}
+
+.dark {
+  --bg: #0c0d0f;
+  --surface: #131519;
+  --surface-subtle: #1b1e24;
+  --ink: #f2efe9;
+  --ink-muted: #928f87;
+  --border: rgba(242, 239, 233, 0.11);
+  --border-strong: rgba(242, 239, 233, 0.24);
+  --accent: #ff6b42;
+  --accent-soft: rgba(255, 107, 66, 0.14);
+  --accent-2: #60a5fa;
+  --pixel-green: #4ade80;
+  --pixel-amber: #fbbf24;
+  --pixel-red: #f87171;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3),
+    0 16px 36px -14px rgba(0, 0, 0, 0.55);
+}
+
+@theme inline {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Space Grotesk", ui-sans-serif, system-ui,
+    sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-pixel: "Silkscreen", "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+  letter-spacing: 0.04em;
+}
+
+/* Subtle architectural dot grid for gallery sections */
+.bg-gallery-dots {
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Subtle pixel-step hover lift */
+.gallery-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.gallery-card:hover {
+  border-color: var(--border-strong);
+}
+
+/* Crisp pixel border shadow accent */
+.pixel-chip {
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
